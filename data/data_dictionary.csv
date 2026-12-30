@@ -1,0 +1,14 @@
+File,Column,Description,Data_Type
+employees.csv,Employee_ID,Unique employee key,Text
+employees.csv,Department_ID,Department foreign key,Text
+attendance.csv,Attendance_ID,Unique attendance record key,Text
+attendance.csv,Attendance_Date,Scheduled work date,Date
+attendance.csv,Attendance_Status,Present / Absent / Half Day / Work From Home / On Leave,Category
+attendance.csv,Working_Hours,Actual hours worked on the date,Decimal hours
+attendance.csv,Productive_Hours,Estimated productive hours; synthetic,Decimal hours
+attendance.csv,Late_Minutes,Minutes after scheduled 09:00 start,Integer minutes
+leave.csv,Leave_ID,Unique leave request key,Text
+leave.csv,Leave_Status,Approved / Rejected / Pending,Category
+overtime.csv,Overtime_ID,Unique overtime record key,Text
+overtime.csv,Overtime_Cost_INR,Synthetic overtime cost in INR,Currency
+departments.csv,Department_ID,Unique department key,Text

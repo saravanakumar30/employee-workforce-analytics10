@@ -1,0 +1,503 @@
+Employee_ID,Employee_Name,Gender,Age,Department_ID,Designation,Joining_Date,Salary_INR,Employment_Status,Department_Name,Manager_Name,Location
+EMP0001,Aarav Gupta,male,29,D01,HR Manager,2019-04-02,37000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0002,Aditya Singh,Female,22,D02,Accountant,2024-02-12,51000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0003,Aarav Naidu,Female,55,D03,IT Manager,2024-10-01,52000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0004,Pooja Sharma,Male,31,D04,Sales Manager,2021-02-13,78000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0005,Ishaan Krishnan,Female,45,D05,Marketing Executive,2019-09-29,69000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0006,Karthik Nair,Male,55,D06,Operations Executive,2024-10-08,142000.0,Active,Operations,Ananya Rao,Chennai
+EMP0007,Vikram Thomas,Male,44,D07,Support Manager,2024-03-11,48000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0008,Suresh Reddy,Male,26,D08,Research Analyst,2018-07-07,134000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0009,Meera Pillai,Female,43,D09,Logistics Coordinator,2021-02-12,109000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0010,Sanjana Menon,Male,36,D10,Office Administrator,2018-10-20,83000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0011,Rahul Krishnan,Male,24,D01,HR Executive,2024-03-31,129000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0012,Aadhya Gupta,Female,57,D02,Finance Manager,2021-07-16,64000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0013,Aadhya Verma,Female,29,D03,Data Analyst,2023-08-07,119000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0014,Deepak Singh,Female,58,D04,Account Manager,2020-12-12,70000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0015,Ira Bose,Female,24,D05,Marketing Executive,2019-07-21,43000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0016,Sanjana Iyer,Female,59,D06,Operations Analyst,2022-09-26,91000.0,Active,Operations,Ananya Rao,Chennai
+EMP0017,Sneha Sharma,Male,28,D07,Support Manager,2024-03-16,137000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0018,Neha Krishnan,Female,48,D08,Research Analyst,2020-12-28,82000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0019,Ira Menon,Male,27,D09,Logistics Manager,2020-12-14,62000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0020,Sanjana Patel,Female,31,D10,Admin Manager,2023-09-11,123000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0021,Sanjana Krishnan,Male,28,D01,HR Analyst,2018-01-03,136000.0,On Notice,Human Resources,Aarav Sharma,Chennai
+EMP0022,Rahul Nair,Female,57,D02,Accountant,2021-06-13,34000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0023,Neha Naidu,Male,29,D03,IT Manager,2018-10-11,145000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0024,Ira Thomas,Female,34,D04,Sales Manager,2020-12-21,120000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0025,Mohan Das,Female,44,D05,SEO Analyst,2020-04-03,139000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0026,Rahul Reddy,Female,22,D06,Operations Manager,2019-05-11,94000.0,Active,Operations,Ananya Rao,Chennai
+EMP0027,Aarav Iyer,Male,24,D07,Support Associate,2020-06-21,32000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0028,Aditya Shetty,Female,52,D08,Research Analyst,2021-09-15,93000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0029,Nisha Bose,Female,51,D09,Supply Chain Analyst,2024-05-27,48000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0030,Diya Mishra,Female,24,D10,Admin Manager,2022-11-01,107000.0,On Notice,Administration,Divya Kumar,Coimbatore
+EMP0031,Vivaan Joshi,Male,27,D01,HR Executive,2019-02-08,48000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0032,Sai Mishra,Female,50,D02,Accountant,2023-01-12,135000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0033,Pooja Naidu,Female,55,D03,Software Developer,2022-12-21,35000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0034,Rohan Mishra,Male,34,D04,Account Manager,2020-08-26,139000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0035,Aarav Joshi,Female,50,D05,SEO Analyst,2022-04-02,78000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0036,Suresh Bose,Female,39,D06,Operations Executive,2024-03-26,31000.0,Active,Operations,Ananya Rao,Chennai
+EMP0037,Vivaan Krishnan,Female,58,D07,Team Lead,2024-01-30,88000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0038,Rohan Nair,Prefer not to say,26,D08,Research Analyst,2023-12-16,32000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0039,Aadhya Kumar,Non-binary,57,D09,Logistics Coordinator,2020-08-21,98000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0040,Aditya Mishra,Male,57,D10,Admin Manager,2024-12-11,64000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0041,Suresh Krishnan,Female,46,D01,HR Executive,2020-04-16,109000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0042,Ananya Iyer,Female,57,D02,Accountant,2023-02-16,33000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0043,Karthik Rao,Male,25,D03,Data Analyst,2023-09-04,71000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0044,Ravi Naidu,Male,54,D04,Sales Executive,2022-11-30,109000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0045,Keerthi Kumar,Male,29,D05,SEO Analyst,2021-05-11,38000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0046,Sai Gupta,Female,34,D06,Operations Manager,2024-03-16,67000.0,Active,Operations,Ananya Rao,Chennai
+EMP0047,Ira Bose,Female,24,D07,Support Associate,2020-12-17,105000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0048,Vivaan Sharma,Female,29,D08,R&D Manager,2021-02-07,57000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0049,Divya Mishra,Male,28,D09,Logistics Coordinator,2022-12-15,144000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0050,Divya Nair,Male,58,D10,Admin Manager,2019-09-03,42000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0051,Vikram Pillai,Male,23,D01,HR Analyst,2018-06-21,50000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0052,Diya Naidu,Male,47,D02,Finance Manager,2019-02-26,119000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0053,Sneha Menon,Prefer not to say,32,D03,IT Manager,2020-08-27,27000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0054,Pooja Mishra,Male,36,D04,Account Manager,2021-09-22,44000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0055,Aadhya Nair,Male,35,D05,Marketing Executive,2019-03-19,128000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0056,Vikram Reddy,Female,33,D06,Operations Analyst,2021-12-03,66000.0,Active,Operations,Ananya Rao,Chennai
+EMP0057,Neha Gupta,Female,53,D07,Team Lead,2018-10-12,110000.0,On Notice,Customer Support,Vikram Patel,Bengaluru
+EMP0058,Ananya Sharma,Female,37,D08,Research Analyst,2024-01-06,98000.0,On Notice,Research and Development,Meera Krishnan,Hyderabad
+EMP0059,Vivaan Kumar,Male,43,D09,Logistics Manager,2020-12-23,124000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0060,Ira Kumar,Female,57,D10,Office Administrator,2024-10-19,56000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0061,Aarav Shetty,Male,55,D01,HR Manager,2022-11-22,116000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0062,Diya Mishra,Female,42,D02,Finance Manager,2020-03-18,64000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0063,Deepak Das,Male,47,D03,IT Support Engineer,2019-05-26,75000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0064,Sai Patel,Female,45,D04,Sales Manager,2024-03-20,119000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0065,Nisha Das,Female,21,D05,SEO Analyst,2024-11-26,60000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0066,Sanjana Krishnan,Male,49,D06,Operations Manager,2024-07-03,51000.0,Active,Operations,Ananya Rao,Chennai
+EMP0067,Suresh Iyer,Female,42,D07,Support Associate,2019-11-27,128000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0068,Suresh Das,Female,33,D08,Research Analyst,2020-08-20,27000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0069,Sanjana Iyer,Female,57,D09,Logistics Coordinator,2023-05-01,115000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0070,Aadhya Reddy,Female,21,D10,Office Administrator,2023-07-18,123000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0071,Pooja Shetty,Male,56,D01,HR Executive,2019-12-22,141000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0072,Sai Verma,Male,56,D02,Finance Manager,2023-02-13,64000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0073,Sanjana Shetty,Female,56,D03,IT Manager,2022-12-18,138000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0074,Meera Gupta,Male,38,D04,Sales Manager,2023-04-29,86000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0075,Meera Iyer,Male,36,D05,SEO Analyst,2021-01-29,66000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0076,Aditya Rao,Female,45,D06,Operations Manager,2024-01-22,43000.0,Active,Operations,Ananya Rao,Chennai
+EMP0077,Priya Mishra,Female,50,D07,Team Lead,2018-09-21,31000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0078,Aadhya Singh,Non-binary,22,D08,R&D Manager,2022-09-17,72000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0079,Vikram Joshi,Male,47,D09,Logistics Manager,2021-12-11,119000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0080,Arun Reddy,Male,38,D10,Admin Executive,2024-10-06,86000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0081,Suresh Joshi,Male,50,D01,HR Executive,2021-10-08,103000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0082,Nisha Singh,Male,26,D02,Finance Manager,2022-06-02,78000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0083,Rohan Nair,Female,41,D03,Data Analyst,2023-03-07,82000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0084,Karthik Mishra,Female,26,D04,Account Manager,2022-04-02,26000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0085,Diya Reddy,Male,23,D05,Marketing Executive,2018-08-02,145000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0086,Sanjana Rao,Female,51,D06,Operations Manager,2018-03-25,38000.0,Active,Operations,Ananya Rao,Chennai
+EMP0087,Meera Gupta,Male,31,D07,Support Manager,2020-06-11,101000.0,On Notice,Customer Support,Vikram Patel,Bengaluru
+EMP0088,Neha Menon,Prefer not to say,27,D08,R&D Manager,2019-04-15,27000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0089,Suresh Joshi,Female,33,D09,Logistics Coordinator,2024-06-16,99000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0090,Arjun Das,Male,59,D10,Office Administrator,2020-09-21,125000.0,On Notice,Administration,Divya Kumar,Coimbatore
+EMP0091,Diya Naidu,Female,44,D01,HR Executive,2018-06-18,88000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0092,Sneha Mishra,Male,27,D02,Finance Analyst,2018-02-21,70000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0093,Mohan Rao,Female,54,D03,IT Support Engineer,2023-02-27,102000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0094,Neha Bose,Male,58,D04,Account Manager,2024-01-14,65000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0095,Karthik Verma,Female,50,D05,Marketing Manager,2018-12-21,102000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0096,Aarav Bose,Male,32,D06,Operations Analyst,2021-10-09,51000.0,Active,Operations,Ananya Rao,Chennai
+EMP0097,Ananya Gupta,Male,38,D07,Support Manager,2020-11-24,25000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0098,Aditya Reddy,Male,52,D08,R&D Manager,2020-02-22,121000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0099,Harish Bose,Female,22,D09,Logistics Coordinator,2023-05-05,61000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0100,Vikram Singh,Female,56,D10,Admin Manager,2020-09-23,68000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0101,Ananya Pillai,Male,38,D01,HR Analyst,2024-03-04,56000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0102,Ananya Kumar,Male,32,D02,Accountant,2020-02-28,51000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0103,Deepak Singh,Prefer not to say,54,D03,IT Support Engineer,2021-02-06,36000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0104,Rahul Pillai,Female,21,D04,Sales Manager,2021-04-28,92000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0105,Vivaan Naidu,Female,29,D05,Marketing Manager,2018-07-06,135000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0106,Sneha Sharma,Male,51,D06,Operations Analyst,2019-02-25,80000.0,Active,Operations,Ananya Rao,Chennai
+EMP0107,Karthik Bose,Female,25,D07,Team Lead,2018-07-30,86000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0108,Sai Rao,Male,40,D08,Research Analyst,2018-08-08,55000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0109,Sanjana Thomas,Male,35,D09,Logistics Manager,2022-09-01,72000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0110,Vikram Singh,Prefer not to say,40,D10,Admin Manager,2022-12-19,103000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0111,Neha Patel,Male,37,D01,HR Manager,2019-02-11,34000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0112,Divya Iyer,Female,47,D02,Finance Analyst,2019-12-13,112000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0113,Vivaan Reddy,Female,39,D03,IT Manager,2021-04-07,33000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0114,Pooja Singh,Male,33,D04,Account Manager,2020-12-19,38000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0115,Keerthi Gupta,Male,25,D05,Marketing Executive,2019-09-03,45000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0116,Deepak Singh,Male,49,D06,Operations Executive,2024-09-03,83000.0,Active,Operations,Ananya Rao,Chennai
+EMP0117,Karthik Shetty,Male,49,D07,Support Associate,2022-07-07,100000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0118,Deepak Krishnan,Male,22,D08,Research Analyst,2022-11-05,53000.0,On Notice,Research and Development,Meera Krishnan,Hyderabad
+EMP0119,Nisha Sharma,Prefer not to say,38,D09,Logistics Manager,2024-06-14,29000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0120,Kavya Shetty,Male,38,D10,Office Administrator,2019-12-19,98000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0121,Aditya Bose,Female,42,D01,HR Analyst,2023-07-08,109000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0122,Ananya Mishra,Male,39,D02,Finance Manager,2019-10-21,144000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0123,Vivaan Verma,Female,37,D03,IT Support Engineer,2024-03-03,38000.0,On Notice,Information Technology,Arjun Menon,Hyderabad
+EMP0124,Sneha Shetty,Male,21,D04,Sales Manager,2022-07-14,135000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0125,Vivaan Patel,Male,52,D05,Marketing Manager,2022-08-20,80000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0126,Karthik Naidu,Female,39,D06,Operations Analyst,2020-04-13,136000.0,Active,Operations,Ananya Rao,Chennai
+EMP0127,Aarav Thomas,Male,31,D07,Team Lead,2019-05-13,94000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0128,Aditya Reddy,Prefer not to say,28,D08,Research Engineer,2022-07-30,145000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0129,Kavya Das,Male,38,D09,Supply Chain Analyst,2019-09-23,130000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0130,Rahul Verma,Male,45,D10,Office Administrator,2023-04-19,141000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0131,Sneha Iyer,Female,47,D01,HR Analyst,2019-07-14,143000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0132,Ravi Sharma,Female,40,D02,Finance Manager,2020-12-30,98000.0,On Notice,Finance,Priya Nair,Bengaluru
+EMP0133,Sneha Rao,Female,51,D03,IT Support Engineer,2023-06-29,66000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0134,Aadhya Verma,Male,33,D04,Sales Manager,2024-02-04,54000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0135,Sneha Mishra,Female,51,D05,Marketing Manager,2020-08-14,140000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0136,Suresh Rao,Male,23,D06,Operations Executive,2022-05-01,88000.0,On Notice,Operations,Ananya Rao,Chennai
+EMP0137,Sneha Kumar,Male,49,D07,Support Associate,2021-09-21,91000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0138,Deepak Rao,Female,30,D08,Research Analyst,2018-03-04,84000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0139,Ananya Thomas,Male,26,D09,Supply Chain Analyst,2020-12-21,133000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0140,Aadhya Krishnan,Male,52,D10,Admin Manager,2023-12-26,28000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0141,Harish Das,Prefer not to say,26,D01,HR Analyst,2020-08-19,36000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0142,Meera Menon,Male,22,D02,Accountant,2019-02-16,65000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0143,Diya Pillai,Female,36,D03,IT Manager,2021-04-16,96000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0144,Rohan Menon,Female,45,D04,Sales Manager,2020-01-08,111000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0145,Sai Reddy,Male,37,D05,SEO Analyst,2024-07-16,56000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0146,Arun Das,Male,31,D06,Operations Executive,2023-03-21,80000.0,Active,Operations,Ananya Rao,Chennai
+EMP0147,Vikram Mishra,Male,50,D07,Team Lead,2024-08-03,49000.0,On Notice,Customer Support,Vikram Patel,Bengaluru
+EMP0148,Arjun Reddy,Female,43,D08,R&D Manager,2023-06-03,61000.0,On Notice,Research and Development,Meera Krishnan,Hyderabad
+EMP0149,Aarav Joshi,Female,57,D09,Logistics Manager,2021-04-24,123000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0150,Keerthi Thomas,Male,39,D10,Office Administrator,2018-07-20,101000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0151,Harish Patel,Male,29,D01,HR Manager,2020-06-16,36000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0152,Vikram Verma,Female,44,D02,Finance Manager,2018-06-11,40000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0153,Ananya Mishra,Female,29,D03,IT Support Engineer,2021-04-23,91000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0154,Ravi Menon,Female,51,D04,Account Manager,2021-01-21,119000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0155,Meera Iyer,Female,35,D05,Marketing Manager,2019-04-17,116000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0156,Sneha Naidu,Female,46,D06,Operations Executive,2022-06-16,57000.0,Active,Operations,Ananya Rao,Chennai
+EMP0157,Diya Gupta,Male,44,D07,Support Associate,2023-02-06,110000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0158,Sanjana Naidu,Female,35,D08,R&D Manager,2018-04-13,32000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0159,Keerthi Das,Male,28,D09,Logistics Coordinator,2023-03-17,29000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0160,Kavya Kumar,Female,55,D10,Office Administrator,2021-05-31,73000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0161,Priya Singh,Male,30,D01,HR Analyst,2024-01-22,107000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0162,Sanjana Mishra,Male,38,D02,Accountant,2023-06-28,112000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0163,Meera Reddy,Male,27,D03,IT Support Engineer,2022-12-22,93000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0164,Vivaan Joshi,Female,28,D04,Account Manager,2022-01-09,35000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0165,Aarav Nair,Male,36,D05,Marketing Executive,2024-09-11,124000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0166,Ravi Naidu,Female,34,D06,Operations Executive,2018-10-09,66000.0,Active,Operations,Ananya Rao,Chennai
+EMP0167,Aarav Gupta,Male,30,D07,Support Associate,2024-09-07,93000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0168,Arjun Sharma,Female,43,D08,Research Analyst,2019-12-16,99000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0169,Karthik Nair,Female,47,D09,Logistics Manager,2019-12-15,38000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0170,Meera Pillai,Male,27,D10,Admin Executive,2023-05-05,88000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0171,Vivaan Shetty,Female,22,D01,HR Executive,2024-11-24,85000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0172,Suresh Kumar,Male,49,D02,Accountant,2022-10-13,139000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0173,Sai Iyer,Female,58,D03,IT Support Engineer,2024-10-27,72000.0,On Notice,Information Technology,Arjun Menon,Hyderabad
+EMP0174,Vikram Verma,Male,48,D04,Sales Executive,2023-12-14,125000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0175,Deepak Patel,Female,35,D05,SEO Analyst,2024-03-08,67000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0176,Priya Kumar,Female,41,D06,Operations Manager,2022-06-22,56000.0,Active,Operations,Ananya Rao,Chennai
+EMP0177,Suresh Bose,Female,26,D07,Support Associate,2019-09-18,79000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0178,Pooja Rao,Male,58,D08,R&D Manager,2022-03-07,95000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0179,Priya Pillai,Male,48,D09,Logistics Manager,2019-05-16,30000.0,On Notice,Logistics,Rohan Gupta,Madurai
+EMP0180,Vikram Pillai,Female,53,D10,Office Administrator,2024-09-25,43000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0181,Sneha Kumar,Female,56,D01,HR Analyst,2020-07-07,38000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0182,Rahul Mishra,Male,56,D02,Accountant,2024-06-09,101000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0183,Aarav Menon,Female,40,D03,IT Support Engineer,2020-12-31,68000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0184,Nisha Joshi,Female,22,D04,Sales Executive,2019-08-10,119000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0185,Priya Verma,Female,44,D05,SEO Analyst,2022-03-21,116000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0186,Sanjana Iyer,Male,30,D06,Operations Executive,2024-05-13,120000.0,Active,Operations,Ananya Rao,Chennai
+EMP0187,Karthik Verma,Male,52,D07,Support Manager,2018-12-01,80000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0188,Neha Shetty,Female,48,D08,Research Analyst,2020-06-01,60000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0189,Kavya Shetty,Male,23,D09,Logistics Coordinator,2024-08-26,74000.0,On Notice,Logistics,Rohan Gupta,Madurai
+EMP0190,Aarav Patel,Female,34,D10,Office Administrator,2018-08-13,121000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0191,Arjun Sharma,Male,48,D01,HR Executive,2021-09-05,40000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0192,Ira Naidu,Male,43,D02,Accountant,2020-07-31,74000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0193,Priya Sharma,Female,25,D03,IT Support Engineer,2018-06-23,97000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0194,Mohan Mishra,Female,46,D04,Sales Executive,2022-07-15,65000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0195,Meera Pillai,Female,27,D05,Marketing Executive,2024-12-06,79000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0196,Aditya Joshi,Male,42,D06,Operations Executive,2023-11-17,66000.0,Active,Operations,Ananya Rao,Chennai
+EMP0197,Ira Kumar,Male,33,D07,Team Lead,2018-11-09,68000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0198,Rahul Kumar,Female,33,D08,Research Analyst,2019-08-28,101000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0199,Rohan Bose,Male,57,D09,Logistics Manager,2018-11-05,81000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0200,Harish Thomas,Female,41,D10,Office Administrator,2024-05-01,80000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0201,Harish Das,Male,58,D01,HR Executive,2022-12-17,69000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0202,Meera Verma,Female,44,D02,Finance Analyst,2021-06-25,33000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0203,Sanjana Thomas,Male,50,D03,Software Developer,2019-01-05,81000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0204,Harish Patel,Female,51,D04,Sales Manager,2024-05-30,43000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0205,Arjun Krishnan,Prefer not to say,26,D05,Marketing Manager,2023-01-20,106000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0206,Mohan Verma,Prefer not to say,54,D06,Operations Manager,2020-10-11,102000.0,Active,Operations,Ananya Rao,Chennai
+EMP0207,Keerthi Das,Female,42,D07,Support Manager,2022-03-08,100000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0208,Aditya Krishnan,Female,45,D08,Research Engineer,2021-10-02,56000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0209,Sneha Rao,Female,58,D09,Logistics Manager,2024-10-04,42000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0210,Harish Joshi,Female,26,D10,Admin Executive,2021-06-24,95000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0211,Ravi Rao,Male,54,D01,HR Executive,2021-09-07,106000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0212,Diya Sharma,Female,32,D02,Accountant,2023-09-14,67000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0213,Ishaan Reddy,Prefer not to say,30,D03,Software Developer,2023-06-15,61000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0214,Ira Naidu,Male,54,D04,Sales Executive,2019-02-19,108000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0215,Sai Thomas,Female,31,D05,Marketing Executive,2024-12-06,130000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0216,Deepak Verma,Female,44,D06,Operations Manager,2019-11-10,116000.0,Active,Operations,Ananya Rao,Chennai
+EMP0217,Sanjana Das,Male,49,D07,Support Associate,2022-12-25,92000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0218,Arun Patel,Female,57,D08,Research Engineer,2023-04-06,83000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0219,Ira Shetty,Female,31,D09,Logistics Coordinator,2022-04-14,126000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0220,Vivaan Bose,Male,56,D10,Office Administrator,2020-10-21,115000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0221,Vikram Iyer,Male,38,D01,HR Analyst,2019-05-26,139000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0222,Aditya Reddy,Male,43,D02,Accountant,2022-11-27,77000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0223,Diya Reddy,Female,26,D03,IT Support Engineer,2023-08-19,52000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0224,Ravi Krishnan,Male,29,D04,Sales Executive,2019-02-10,60000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0225,Mohan Rao,Male,51,D05,SEO Analyst,2023-04-20,102000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0226,Aarav Gupta,Female,30,D06,Operations Manager,2018-11-21,144000.0,Active,Operations,Ananya Rao,Chennai
+EMP0227,Priya Kumar,Male,36,D07,Team Lead,2023-12-02,39000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0228,Harish Thomas,Female,28,D08,Research Engineer,2022-09-16,100000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0229,Nisha Reddy,Male,39,D09,Supply Chain Analyst,2023-10-12,24000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0230,Nisha Mishra,Female,26,D10,Admin Manager,2020-09-12,70000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0231,Divya Shetty,Male,53,D01,HR Manager,2023-11-25,26000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0232,Vivaan Joshi,Prefer not to say,37,D02,Finance Manager,2023-04-10,26000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0233,Diya Reddy,Male,27,D03,IT Support Engineer,2018-10-04,41000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0234,Ananya Menon,Male,50,D04,Sales Manager,2024-02-15,85000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0235,Aditya Verma,Female,33,D05,Marketing Executive,2019-07-07,125000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0236,Ananya Das,Male,55,D06,Operations Analyst,2018-06-21,56000.0,Active,Operations,Ananya Rao,Chennai
+EMP0237,Vikram Pillai,Male,24,D07,Support Manager,2020-02-22,66000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0238,Priya Joshi,Male,45,D08,Research Engineer,2022-02-16,47000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0239,Diya Shetty,Female,26,D09,Logistics Manager,2023-07-31,78000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0240,Ravi Menon,Male,41,D10,Office Administrator,2024-10-03,34000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0241,Vikram Verma,Male,48,D01,HR Executive,2021-04-25,112000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0242,Vivaan Pillai,Male,48,D02,Finance Analyst,2023-01-06,105000.0,On Notice,Finance,Priya Nair,Bengaluru
+EMP0243,Aditya Joshi,Female,31,D03,Software Developer,2018-08-23,42000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0244,Vivaan Rao,Female,44,D04,Account Manager,2022-11-30,73000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0245,Sanjana Rao,Male,44,D05,SEO Analyst,2018-05-13,80000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0246,Sai Shetty,Female,41,D06,Operations Manager,2024-06-08,59000.0,Active,Operations,Ananya Rao,Chennai
+EMP0247,Aarav Menon,Male,45,D07,Support Manager,2019-04-10,39000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0248,Mohan Verma,Female,39,D08,R&D Manager,2020-12-02,141000.0,On Notice,Research and Development,Meera Krishnan,Hyderabad
+EMP0249,Arjun Rao,Male,49,D09,Logistics Coordinator,2020-03-30,139000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0250,Pooja Krishnan,Male,25,D10,Admin Manager,2018-12-26,93000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0251,Sneha Menon,Male,32,D01,HR Analyst,2021-05-13,89000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0252,Pooja Rao,Female,52,D02,Accountant,2020-04-03,70000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0253,Meera Naidu,Female,26,D03,Software Developer,2022-02-20,63000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0254,Ira Mishra,Male,57,D04,Sales Executive,2023-05-15,40000.0,On Notice,Sales,Kavya Iyer,Madurai
+EMP0255,Meera Verma,Male,43,D05,Marketing Executive,2018-10-31,136000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0256,Harish Singh,Female,29,D06,Operations Analyst,2024-03-08,88000.0,Active,Operations,Ananya Rao,Chennai
+EMP0257,Ravi Kumar,Male,40,D07,Support Associate,2018-08-15,44000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0258,Diya Shetty,Male,26,D08,Research Engineer,2020-07-12,49000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0259,Karthik Rao,Male,55,D09,Logistics Coordinator,2024-03-06,88000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0260,Nisha Rao,Female,59,D10,Admin Executive,2024-08-21,131000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0261,Ravi Sharma,Female,57,D01,HR Analyst,2018-06-18,107000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0262,Priya Thomas,Male,52,D02,Finance Manager,2024-06-01,93000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0263,Kavya Reddy,Male,46,D03,IT Support Engineer,2021-05-22,82000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0264,Rohan Verma,Female,50,D04,Sales Executive,2018-09-03,67000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0265,Sneha Krishnan,Male,43,D05,SEO Analyst,2021-07-04,40000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0266,Divya Kumar,Female,50,D06,Operations Executive,2023-10-11,58000.0,Active,Operations,Ananya Rao,Chennai
+EMP0267,Arjun Nair,Female,45,D07,Support Manager,2019-08-01,77000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0268,Ravi Krishnan,Male,41,D08,Research Analyst,2019-10-17,121000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0269,Meera Bose,Male,52,D09,Logistics Coordinator,2023-10-10,35000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0270,Meera Reddy,Female,43,D10,Office Administrator,2023-09-02,30000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0271,Arun Bose,Female,21,D01,HR Executive,2024-09-13,79000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0272,Deepak Pillai,Male,44,D02,Accountant,2020-12-19,75000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0273,Ishaan Pillai,Male,25,D03,IT Manager,2024-04-20,88000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0274,Karthik Thomas,Male,28,D04,Sales Executive,2024-03-02,36000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0275,Divya Pillai,Male,33,D05,Marketing Manager,2021-10-20,89000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0276,Vivaan Nair,Female,42,D06,Operations Analyst,2018-06-14,90000.0,Active,Operations,Ananya Rao,Chennai
+EMP0277,Arun Shetty,Female,41,D07,Support Associate,2024-10-19,74000.0,On Notice,Customer Support,Vikram Patel,Bengaluru
+EMP0278,Nisha Krishnan,Male,53,D08,R&D Manager,2021-05-10,86000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0279,Kavya Sharma,Female,28,D09,Supply Chain Analyst,2021-05-12,98000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0280,Sanjana Bose,Female,58,D10,Admin Manager,2018-04-20,53000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0281,Kavya Menon,Male,45,D01,HR Executive,2024-07-18,129000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0282,Nisha Kumar,Female,49,D02,Finance Analyst,2018-05-10,77000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0283,Priya Shetty,Male,51,D03,Software Developer,2020-04-15,114000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0284,Divya Krishnan,Prefer not to say,51,D04,Sales Manager,2020-04-29,72000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0285,Meera Naidu,Female,43,D05,Marketing Manager,2019-12-11,122000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0286,Sanjana Bose,Female,36,D06,Operations Analyst,2020-12-18,95000.0,Active,Operations,Ananya Rao,Chennai
+EMP0287,Neha Das,Male,52,D07,Team Lead,2021-05-04,85000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0288,Vikram Kumar,Male,55,D08,Research Engineer,2021-01-25,138000.0,On Notice,Research and Development,Meera Krishnan,Hyderabad
+EMP0289,Neha Rao,Female,39,D09,Logistics Manager,2021-11-14,34000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0290,Harish Gupta,Male,34,D10,Office Administrator,2022-12-17,129000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0291,Mohan Gupta,Female,58,D01,HR Executive,2024-04-21,55000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0292,Rahul Reddy,Female,47,D02,Finance Analyst,2023-12-16,115000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0293,Aarav Naidu,Prefer not to say,31,D03,IT Manager,2019-07-18,107000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0294,Kavya Patel,Male,39,D04,Account Manager,2023-05-03,60000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0295,Harish Singh,Female,23,D05,Marketing Executive,2019-01-02,77000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0296,Keerthi Nair,Prefer not to say,46,D06,Operations Analyst,2019-12-22,47000.0,Active,Operations,Ananya Rao,Chennai
+EMP0297,Arun Nair,Female,57,D07,Support Manager,2021-03-31,37000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0298,Vikram Verma,Prefer not to say,55,D08,R&D Manager,2021-10-04,87000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0299,Sneha Shetty,Male,33,D09,Logistics Coordinator,2019-07-04,66000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0300,Harish Gupta,Male,21,D10,Admin Manager,2023-02-23,67000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0301,Suresh Patel,Female,46,D01,HR Analyst,2024-05-14,89000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0302,Suresh Kumar,Female,29,D02,Finance Analyst,2022-06-30,65000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0303,Karthik Joshi,Female,38,D03,IT Support Engineer,2018-01-28,62000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0304,Aarav Gupta,Male,36,D04,Sales Executive,2024-06-04,109000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0305,Rohan Joshi,Male,40,D05,Marketing Manager,2021-06-10,39000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0306,Diya Thomas,Female,29,D06,Operations Analyst,2021-04-23,43000.0,Active,Operations,Ananya Rao,Chennai
+EMP0307,Diya Mishra,Male,51,D07,Support Manager,2024-10-17,126000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0308,Neha Reddy,Male,59,D08,Research Analyst,2020-06-13,91000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0309,Aditya Singh,Female,56,D09,Logistics Manager,2022-01-21,49000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0310,Rohan Krishnan,Male,49,D10,Office Administrator,2019-09-06,111000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0311,Kavya Iyer,Male,49,D01,HR Executive,2024-07-16,82000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0312,Meera Singh,Female,50,D02,Finance Manager,2022-08-29,127000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0313,Aadhya Gupta,Male,34,D03,Software Developer,2018-03-31,29000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0314,Divya Nair,Male,25,D04,Account Manager,2018-09-19,28000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0315,Neha Rao,Male,47,D05,SEO Analyst,2020-01-08,138000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0316,Aadhya Iyer,Male,55,D06,Operations Executive,2022-03-27,107000.0,Active,Operations,Ananya Rao,Chennai
+EMP0317,Rohan Naidu,Female,29,D07,Support Manager,2019-05-01,52000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0318,Vikram Verma,Male,55,D08,Research Engineer,2018-04-04,92000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0319,Rahul Verma,Female,38,D09,Logistics Coordinator,2020-07-29,143000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0320,Vivaan Mishra,Male,22,D10,Office Administrator,2019-04-08,50000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0321,Vivaan Verma,Male,24,D01,HR Executive,2024-08-29,118000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0322,Rahul Naidu,Female,24,D02,Accountant,2022-12-03,88000.0,On Notice,Finance,Priya Nair,Bengaluru
+EMP0323,Ravi Singh,Female,59,D03,IT Support Engineer,2020-08-17,54000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0324,Suresh Shetty,Female,40,D04,Account Manager,2019-08-10,31000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0325,Arun Menon,Male,48,D05,Marketing Manager,2024-08-20,87000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0326,Harish Joshi,Male,41,D06,Operations Manager,2021-11-11,77000.0,Active,Operations,Ananya Rao,Chennai
+EMP0327,Aadhya Menon,Male,51,D07,Support Associate,2021-05-13,132000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0328,Pooja Verma,Male,56,D08,Research Engineer,2019-08-15,77000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0329,Aadhya Reddy,Female,42,D09,Logistics Manager,2019-07-04,34000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0330,Aditya Naidu,Male,33,D10,Office Administrator,2022-02-28,58000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0331,Sanjana Nair,Male,33,D01,HR Manager,2024-10-13,116000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0332,Kavya Patel,Male,42,D02,Finance Analyst,2020-06-07,140000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0333,Deepak Kumar,Male,51,D03,Data Analyst,2020-02-18,113000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0334,Aadhya Reddy,Male,39,D04,Account Manager,2020-04-17,83000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0335,Vikram Gupta,Female,52,D05,SEO Analyst,2022-01-11,36000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0336,Neha Krishnan,Male,44,D06,Operations Analyst,2023-04-08,76000.0,Active,Operations,Ananya Rao,Chennai
+EMP0337,Deepak Rao,Female,56,D07,Support Manager,2020-06-25,98000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0338,Sai Patel,Female,45,D08,R&D Manager,2021-04-24,130000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0339,Harish Krishnan,Female,52,D09,Logistics Manager,2024-03-05,106000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0340,Rohan Pillai,Female,55,D10,Admin Executive,2023-03-03,47000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0341,Harish Nair,Male,25,D01,HR Manager,2024-01-30,30000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0342,Sai Reddy,Female,30,D02,Accountant,2022-08-17,51000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0343,Vivaan Thomas,Male,51,D03,IT Manager,2022-03-09,26000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0344,Priya Sharma,Female,38,D04,Sales Manager,2024-03-09,60000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0345,Pooja Menon,Female,27,D05,Marketing Manager,2022-10-30,43000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0346,Ira Gupta,Male,38,D06,Operations Analyst,2024-12-13,34000.0,Active,Operations,Ananya Rao,Chennai
+EMP0347,Meera Singh,Female,35,D07,Team Lead,2022-07-22,111000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0348,Harish Nair,Female,45,D08,Research Engineer,2018-11-27,94000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0349,Mohan Menon,Female,48,D09,Logistics Manager,2018-02-08,124000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0350,Arun Shetty,Male,35,D10,Office Administrator,2019-01-26,139000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0351,Kavya Gupta,Female,25,D01,HR Manager,2024-05-10,142000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0352,Nisha Nair,Female,41,D02,Accountant,2024-02-03,50000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0353,Keerthi Iyer,Female,57,D03,Data Analyst,2022-06-20,96000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0354,Suresh Naidu,Female,29,D04,Sales Manager,2022-05-13,116000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0355,Vivaan Kumar,Female,25,D05,SEO Analyst,2021-11-17,101000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0356,Aadhya Krishnan,Female,38,D06,Operations Analyst,2024-09-05,86000.0,Active,Operations,Ananya Rao,Chennai
+EMP0357,Aadhya Mishra,Female,58,D07,Support Manager,2024-03-15,72000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0358,Vikram Reddy,Male,26,D08,Research Engineer,2024-12-08,43000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0359,Deepak Joshi,Female,27,D09,Logistics Coordinator,2019-09-24,24000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0360,Diya Gupta,Female,26,D10,Office Administrator,2022-12-27,79000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0361,Ira Mishra,Female,26,D01,HR Analyst,2024-03-22,94000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0362,Pooja Krishnan,Male,21,D02,Finance Analyst,2024-09-15,76000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0363,Deepak Naidu,Male,36,D03,Data Analyst,2018-12-13,111000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0364,Karthik Das,Female,30,D04,Sales Executive,2019-07-23,45000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0365,Vikram Bose,Male,44,D05,SEO Analyst,2022-09-21,144000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0366,Sanjana Thomas,Female,27,D06,Operations Executive,2023-07-24,62000.0,Active,Operations,Ananya Rao,Chennai
+EMP0367,Ananya Thomas,Female,42,D07,Team Lead,2022-06-09,66000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0368,Sai Das,Female,33,D08,Research Engineer,2024-08-31,64000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0369,Ananya Das,Male,52,D09,Logistics Manager,2022-06-20,124000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0370,Karthik Joshi,Female,57,D10,Office Administrator,2022-03-21,99000.0,On Notice,Administration,Divya Kumar,Coimbatore
+EMP0371,Suresh Naidu,Female,50,D01,HR Manager,2020-01-07,50000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0372,Ravi Iyer,Male,47,D02,Finance Manager,2021-04-08,87000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0373,Rahul Gupta,Male,48,D03,IT Manager,2021-05-25,33000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0374,Kavya Singh,Female,53,D04,Sales Manager,2024-09-15,77000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0375,Mohan Naidu,Male,26,D05,Marketing Executive,2022-01-12,122000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0376,Rohan Thomas,Female,46,D06,Operations Analyst,2021-12-25,125000.0,Active,Operations,Ananya Rao,Chennai
+EMP0377,Arjun Gupta,Female,54,D07,Support Manager,2018-02-13,98000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0378,Meera Pillai,Female,58,D08,R&D Manager,2020-06-24,88000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0379,Kavya Kumar,Female,26,D09,Logistics Coordinator,2018-04-11,130000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0380,Diya Das,Female,34,D10,Admin Manager,2019-08-04,85000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0381,Meera Verma,Female,40,D01,HR Executive,2019-02-04,127000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0382,Sneha Krishnan,Male,31,D02,Finance Manager,2018-04-03,55000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0383,Rohan Krishnan,Male,50,D03,Data Analyst,2024-03-10,126000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0384,Rohan Mishra,Female,33,D04,Account Manager,2020-01-26,99000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0385,Mohan Patel,Female,25,D05,Marketing Manager,2018-01-19,37000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0386,Rohan Pillai,Female,50,D06,Operations Executive,2024-01-09,57000.0,Active,Operations,Ananya Rao,Chennai
+EMP0387,Ira Krishnan,Male,46,D07,Support Manager,2023-06-28,38000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0388,Sanjana Menon,Male,40,D08,R&D Manager,2023-02-19,99000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0389,Ananya Kumar,Female,28,D09,Logistics Coordinator,2019-07-03,71000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0390,Aadhya Mishra,Male,57,D10,Admin Executive,2023-09-24,78000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0391,Mohan Menon,Male,52,D01,HR Analyst,2024-01-11,41000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0392,Sanjana Nair,Male,21,D02,Finance Analyst,2023-01-22,41000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0393,Divya Shetty,Male,47,D03,IT Manager,2022-04-22,77000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0394,Kavya Menon,Female,22,D04,Sales Executive,2022-12-24,61000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0395,Divya Das,Female,50,D05,Marketing Manager,2020-07-09,119000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0396,Divya Shetty,Female,28,D06,Operations Analyst,2023-07-22,123000.0,Active,Operations,Ananya Rao,Chennai
+EMP0397,Divya Nair,Male,49,D07,Support Manager,2022-02-11,51000.0,On Notice,Customer Support,Vikram Patel,Bengaluru
+EMP0398,Deepak Reddy,Female,23,D08,Research Engineer,2019-02-24,57000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0399,Meera Kumar,Male,36,D09,Logistics Coordinator,2018-12-23,127000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0400,Sneha Thomas,Male,31,D10,Admin Manager,2021-12-07,41000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0401,Pooja Nair,Male,55,D01,HR Analyst,2020-04-27,100000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0402,Mohan Das,Female,38,D02,Finance Manager,2021-08-18,139000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0403,Sai Mishra,Male,38,D03,Data Analyst,2019-01-26,113000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0404,Sai Krishnan,Male,46,D04,Account Manager,2020-10-19,42000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0405,Harish Mishra,Female,25,D05,Marketing Manager,2021-01-05,125000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0406,Aadhya Shetty,Male,44,D06,Operations Analyst,2019-01-17,145000.0,Active,Operations,Ananya Rao,Chennai
+EMP0407,Aarav Iyer,Male,50,D07,Support Manager,2024-07-11,109000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0408,Pooja Naidu,Female,48,D08,Research Analyst,2018-09-17,87000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0409,Ananya Naidu,Male,57,D09,Supply Chain Analyst,2021-03-07,124000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0410,Vivaan Kumar,Male,50,D10,Office Administrator,2018-07-18,39000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0411,Meera Verma,Female,48,D01,HR Executive,2019-10-10,112000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0412,Rohan Gupta,Female,44,D02,Finance Analyst,2021-05-21,34000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0413,Vivaan Joshi,Male,35,D03,IT Manager,2019-11-09,107000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0414,Aarav Patel,Male,29,D04,Sales Manager,2019-01-25,52000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0415,Aarav Sharma,Male,28,D05,SEO Analyst,2022-12-28,112000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0416,Rahul Joshi,Female,27,D06,Operations Executive,2018-10-18,64000.0,Active,Operations,Ananya Rao,Chennai
+EMP0417,Sai Joshi,Male,29,D07,Support Manager,2021-05-10,110000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0418,Nisha Sharma,Male,31,D08,Research Engineer,2023-12-13,68000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0419,Keerthi Mishra,Male,49,D09,Logistics Coordinator,2019-09-13,35000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0420,Neha Kumar,Male,45,D10,Admin Executive,2019-07-28,78000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0421,Rahul Gupta,Male,36,D01,HR Manager,2019-07-27,100000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0422,Vikram Sharma,Male,40,D02,Accountant,2024-10-24,90000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0423,Deepak Joshi,Female,24,D03,Data Analyst,2020-02-12,87000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0424,Kavya Thomas,Female,21,D04,Account Manager,2020-09-14,143000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0425,Sneha Singh,Female,55,D05,Marketing Manager,2022-05-04,46000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0426,Aarav Singh,Female,37,D06,Operations Executive,2018-10-26,29000.0,Active,Operations,Ananya Rao,Chennai
+EMP0427,Ira Das,Male,53,D07,Team Lead,2022-06-19,78000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0428,Harish Naidu,Male,30,D08,Research Engineer,2018-12-04,34000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0429,Keerthi Patel,Prefer not to say,30,D09,Logistics Manager,2023-09-26,65000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0430,Vikram Mishra,Male,36,D10,Office Administrator,2018-09-28,55000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0431,Arjun Verma,Male,24,D01,HR Analyst,2022-11-15,109000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0432,Arjun Sharma,Male,21,D02,Accountant,2019-12-21,87000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0433,Ira Gupta,Female,29,D03,IT Support Engineer,2023-11-13,117000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0434,Ananya Mishra,Female,25,D04,Account Manager,2018-05-01,115000.0,On Notice,Sales,Kavya Iyer,Madurai
+EMP0435,Kavya Verma,Male,24,D05,SEO Analyst,2018-11-12,133000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0436,Rohan Gupta,Male,57,D06,Operations Manager,2022-02-15,116000.0,Active,Operations,Ananya Rao,Chennai
+EMP0437,Aarav Nair,Male,21,D07,Support Associate,2023-09-16,29000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0438,Keerthi Rao,Female,23,D08,R&D Manager,2022-04-18,126000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0439,Rahul Krishnan,Female,41,D09,Supply Chain Analyst,2022-09-14,129000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0440,Arjun Shetty,Male,24,D10,Office Administrator,2022-03-08,52000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0441,Aadhya Iyer,Male,39,D01,HR Analyst,2018-07-08,65000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0442,Aarav Pillai,Female,57,D02,Finance Analyst,2023-02-14,118000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0443,Diya Singh,Prefer not to say,33,D03,Data Analyst,2023-03-16,43000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0444,Aarav Reddy,Male,21,D04,Account Manager,2022-08-07,24000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0445,Sneha Das,Female,54,D05,Marketing Executive,2022-03-22,77000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0446,Sai Gupta,Female,35,D06,Operations Manager,2018-09-03,76000.0,Active,Operations,Ananya Rao,Chennai
+EMP0447,Meera Iyer,Male,53,D07,Support Associate,2022-03-06,105000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0448,Nisha Singh,Female,29,D08,Research Analyst,2018-11-03,61000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0449,Keerthi Joshi,Male,41,D09,Supply Chain Analyst,2021-07-14,81000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0450,Ishaan Rao,Male,58,D10,Office Administrator,2018-11-02,43000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0451,Meera Krishnan,Female,55,D01,HR Analyst,2023-01-16,122000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0452,Meera Gupta,Male,26,D02,Accountant,2021-06-16,127000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0453,Vivaan Patel,Male,41,D03,Data Analyst,2024-10-07,35000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0454,Aadhya Shetty,Female,40,D04,Account Manager,2021-12-28,128000.0,On Notice,Sales,Kavya Iyer,Madurai
+EMP0455,Aadhya Verma,Male,56,D05,Marketing Executive,2018-05-08,36000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0456,Arjun Sharma,Female,35,D06,Operations Executive,2019-07-27,49000.0,Active,Operations,Ananya Rao,Chennai
+EMP0457,Suresh Iyer,Male,37,D07,Support Associate,2022-03-05,26000.0,On Notice,Customer Support,Vikram Patel,Bengaluru
+EMP0458,Arun Verma,Male,26,D08,Research Engineer,2020-03-20,39000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0459,Vivaan Menon,Male,48,D09,Logistics Manager,2023-03-04,74000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0460,Suresh Mishra,Female,34,D10,Office Administrator,2022-04-17,59000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0461,Vivaan Thomas,Male,36,D01,HR Manager,2019-09-01,61000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0462,Kavya Nair,Female,45,D02,Accountant,2024-03-05,77000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0463,Rahul Naidu,Male,45,D03,IT Support Engineer,2023-11-24,85000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0464,Diya Singh,Male,45,D04,Account Manager,2023-06-09,47000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0465,Rahul Sharma,Male,38,D05,Marketing Executive,2024-09-11,127000.0,On Notice,Marketing,Rahul Das,Coimbatore
+EMP0466,Diya Singh,Prefer not to say,31,D06,Operations Executive,2023-12-09,55000.0,Active,Operations,Ananya Rao,Chennai
+EMP0467,Divya Nair,Male,35,D07,Support Manager,2020-12-27,132000.0,On Notice,Customer Support,Vikram Patel,Bengaluru
+EMP0468,Diya Menon,Female,58,D08,Research Engineer,2022-05-10,127000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0469,Keerthi Singh,Female,43,D09,Logistics Manager,2022-01-09,96000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0470,Ravi Bose,Male,32,D10,Admin Executive,2020-02-11,28000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0471,Sanjana Reddy,Female,51,D01,HR Executive,2020-08-10,66000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0472,Pooja Rao,Female,32,D02,Finance Analyst,2020-04-05,31000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0473,Mohan Rao,Male,54,D03,IT Support Engineer,2024-07-30,33000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0474,Nisha Kumar,Female,41,D04,Sales Executive,2022-06-09,44000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0475,Pooja Bose,Male,32,D05,Marketing Manager,2022-11-25,95000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0476,Pooja Pillai,Female,58,D06,Operations Executive,2024-11-18,72000.0,Active,Operations,Ananya Rao,Chennai
+EMP0477,Sai Menon,Male,57,D07,Team Lead,2021-04-21,132000.0,On Notice,Customer Support,Vikram Patel,Bengaluru
+EMP0478,Vivaan Menon,Male,35,D08,R&D Manager,2024-05-13,96000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0479,Sai Krishnan,Male,36,D09,Supply Chain Analyst,2023-07-26,64000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0480,Ravi Krishnan,Female,37,D10,Office Administrator,2018-12-30,55000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0481,Karthik Kumar,Male,24,D01,HR Analyst,2021-12-06,80000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0482,Arun Mishra,Male,45,D02,Finance Analyst,2019-11-13,93000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0483,Pooja Singh,Male,35,D03,Data Analyst,2023-05-18,81000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0484,Vikram Sharma,Female,27,D04,Sales Executive,2018-05-17,67000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0485,Rohan Iyer,Male,26,D05,SEO Analyst,2022-03-18,100000.0,On Notice,Marketing,Rahul Das,Coimbatore
+EMP0486,Mohan Sharma,Female,31,D06,Operations Manager,2023-06-01,137000.0,Active,Operations,Ananya Rao,Chennai
+EMP0487,Arjun Krishnan,Female,33,D07,Team Lead,2018-08-08,113000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0488,Karthik Das,Female,27,D08,Research Analyst,2024-01-22,74000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0489,Sai Nair,Female,48,D09,Logistics Coordinator,2023-07-04,61000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0490,Kavya Patel,Female,34,D10,Office Administrator,2024-09-24,105000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0491,Kavya Kumar,Female,46,D01,HR Analyst,2018-12-02,86000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0492,Aditya Naidu,Female,44,D02,Finance Analyst,2020-12-21,71000.0,Active,Finance,Priya Nair,Bengaluru
+EMP0493,Karthik Verma,Male,35,D03,IT Support Engineer,2018-07-02,96000.0,Active,Information Technology,Arjun Menon,Hyderabad
+EMP0494,Aditya Pillai,Male,47,D04,Sales Manager,2019-02-01,53000.0,Active,Sales,Kavya Iyer,Madurai
+EMP0495,Ravi Shetty,Female,55,D05,Marketing Manager,2022-05-05,134000.0,Active,Marketing,Rahul Das,Coimbatore
+EMP0496,Arun Reddy,Male,26,D06,Operations Analyst,2024-06-03,139000.0,Active,Operations,Ananya Rao,Chennai
+EMP0497,Ira Singh,Male,57,D07,Support Manager,2018-05-23,103000.0,Active,Customer Support,Vikram Patel,Bengaluru
+EMP0498,Rohan Menon,Prefer not to say,33,D08,Research Analyst,2023-01-14,29000.0,Active,Research and Development,Meera Krishnan,Hyderabad
+EMP0499,Ishaan Rao,Male,37,D09,Supply Chain Analyst,2022-11-19,140000.0,Active,Logistics,Rohan Gupta,Madurai
+EMP0500,Aditya Joshi,Male,56,D10,Admin Executive,2018-10-02,133000.0,Active,Administration,Divya Kumar,Coimbatore
+EMP0501,Rahul Kumar,Male,25,D01,Data Analyst,2026-12-04,35000.0,Active,Human Resources,Aarav Sharma,Chennai
+EMP0502,Rahul Kumar,Male,25,D01,Data Analyst,2026-12-04,35000.0,Active,Human Resources,Aarav Sharma,Chennai

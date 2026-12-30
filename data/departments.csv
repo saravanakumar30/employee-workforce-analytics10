@@ -1,0 +1,11 @@
+Department_ID,Department_Name,Manager_Name,Location
+D01,Human Resources,Aarav Sharma,Chennai
+D02,Finance,Priya Nair,Bengaluru
+D03,Information Technology,Arjun Menon,Hyderabad
+D04,Sales,Kavya Iyer,Madurai
+D05,Marketing,Rahul Das,Coimbatore
+D06,Operations,Ananya Rao,Chennai
+D07,Customer Support,Vikram Patel,Bengaluru
+D08,Research and Development,Meera Krishnan,Hyderabad
+D09,Logistics,Rohan Gupta,Madurai
+D10,Administration,Divya Kumar,Coimbatore
