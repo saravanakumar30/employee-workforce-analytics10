@@ -73,13 +73,7 @@ def get_employees():
         raise HTTPException(status_code=500, detail=str(error))
 
 
-@app.get("/get-dashboard-data")
-def get_dashboard_data():
-    """Return all five tables required by the Streamlit analytics dashboard."""
-    try:
-        return fetch_dashboard_data()
-    except Exception as error:
-        raise HTTPException(status_code=500, detail=str(error))
+
 
 
 @app.post("/add-employee", status_code=201)
