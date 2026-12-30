@@ -782,37 +782,37 @@ def api_request(method, endpoint, **kwargs):
         raise RuntimeError(f"API error ({response.status_code}): {detail}") from error
 
 
-@st.cache_data(ttl=1200, show_spinner="Loading workforce data...")
-def get_data():
-    """Load, prepare, and type-convert dashboard data once per cache refresh."""
-    payload = api_request("GET", "/get-dashboard-data")
-    raw = {
-        table: pd.DataFrame(payload.get(table, []))
-        for table in ("employees", "attendance", "leave", "overtime", "departments")
-    }
-    data = prepare_data(raw)
+# @st.cache_data(ttl=1200, show_spinner="Loading workforce data...")
+# def get_data():
+#     """Load, prepare, and type-convert dashboard data once per cache refresh."""
+#     payload = api_request("GET", "/get-dashboard-data")
+#     raw = {
+#         table: pd.DataFrame(payload.get(table, []))
+#         for table in ("employees", "attendance", "leave", "overtime", "departments")
+#     }
+#     data = prepare_data(raw)
 
-    # Convert date columns once, inside the cached function.
-    date_columns = {
-        "attendance": ("Attendance_Date",),
-        "overtime": ("Attendance_Date",),
-        "leave": ("Start_Date", "End_Date"),
-        "employees": ("Joining_Date",),
-    }
-    for table, columns in date_columns.items():
-        frame = data.get(table)
-        if frame is not None:
-            for column in columns:
-                if column in frame.columns:
-                    frame[column] = pd.to_datetime(frame[column], errors="coerce")
+#     # Convert date columns once, inside the cached function.
+#     date_columns = {
+#         "attendance": ("Attendance_Date",),
+#         "overtime": ("Attendance_Date",),
+#         "leave": ("Start_Date", "End_Date"),
+#         "employees": ("Joining_Date",),
+#     }
+#     for table, columns in date_columns.items():
+#         frame = data.get(table)
+#         if frame is not None:
+#             for column in columns:
+#                 if column in frame.columns:
+#                     frame[column] = pd.to_datetime(frame[column], errors="coerce")
 
-    # Normalize employee IDs once. This avoids repeated astype(str) conversions
-    # across every filter interaction and dashboard rerun.
-    for table in ("employees", "attendance", "leave", "overtime"):
-        frame = data.get(table)
-        if frame is not None and "Employee_ID" in frame.columns:
-            frame["_Employee_ID_Key"] = frame["Employee_ID"].astype("string").str.strip()
-    return data
+#     # Normalize employee IDs once. This avoids repeated astype(str) conversions
+#     # across every filter interaction and dashboard rerun.
+#     for table in ("employees", "attendance", "leave", "overtime"):
+#         frame = data.get(table)
+#         if frame is not None and "Employee_ID" in frame.columns:
+#             frame["_Employee_ID_Key"] = frame["Employee_ID"].astype("string").str.strip()
+#     return data
 
 
 def refresh_data():
