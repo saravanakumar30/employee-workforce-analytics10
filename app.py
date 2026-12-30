@@ -742,8 +742,7 @@ def show_chart(fig, key=None):
 # =====================================================
 # DATA LOADING THROUGH FASTAPI
 # =====================================================
-
-API_BASE_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000").rstrip("/")
+API_BASE_URL = os.getenv("API_BASE_URL", "https://employee-workforce-analytics10.onrender.com").rstrip("/")
 API_TIMEOUT = (5, 45)  # connect timeout, response timeout
 
 
