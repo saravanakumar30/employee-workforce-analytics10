@@ -743,7 +743,7 @@ def show_chart(fig, key=None):
 # DATA LOADING THROUGH FASTAPI
 # =====================================================
 API_BASE_URL = os.getenv("API_BASE_URL", "https://employee-workforce-analytics10.onrender.com").rstrip("/")
-API_TIMEOUT = (5, 45)  # connect timeout, response timeout
+API_TIMEOUT = (10, 120)  # connect timeout, response timeout
 
 
 @st.cache_resource
@@ -772,7 +772,7 @@ def api_request(method, endpoint, **kwargs):
         ) from error
     except requests.exceptions.Timeout as error:
         raise RuntimeError(
-            "FastAPI did not respond within 45 seconds. Check that the API and MySQL are running."
+            "FastAPI did not respond within 120 seconds. Check that the API and database are running."
         ) from error
     except requests.exceptions.HTTPError as error:
         try:
