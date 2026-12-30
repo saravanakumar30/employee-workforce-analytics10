@@ -28,20 +28,20 @@ def fetch_employees():
             cursor.close()
         connection.close()
 
-def fetch_dashboard_data():
-    """Fetch all tables required by the Streamlit dashboard."""
-    connection = get_db_connection()
-    cursor = None
-    try:
-        cursor = connection.cursor(dictionary=True)
-        return {
-            table: _fetch_rows(cursor, query)
-            for table, query in TABLE_QUERIES.items()
-        }
-    finally:
-        if cursor:
-            cursor.close()
-        connection.close()
+# def fetch_dashboard_data():
+#     """Fetch all tables required by the Streamlit dashboard."""
+#     connection = get_db_connection()
+#     cursor = None
+#     try:
+#         cursor = connection.cursor(dictionary=True)
+#         return {
+#             table: _fetch_rows(cursor, query)
+#             for table, query in TABLE_QUERIES.items()
+#         }
+#     finally:
+#         if cursor:
+#             cursor.close()
+#         connection.close()
 
 
 def add_new_employee(employee):
